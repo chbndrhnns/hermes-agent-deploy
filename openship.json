@@ -1,0 +1,8 @@
+{
+  "$schema": "https://openship.io/openship.schema.json",
+  "name": "hermes-agent",
+  "framework": "docker-compose",
+  "composePath": "docker-compose.yml",
+  "port": 9119,
+  "domains": ["hermes.rschl.de"]
+}
